@@ -51,3 +51,5 @@
 	addIgnoredFile = false
 	mergeConflict = false
 	submoduleMergeConflict = false
+[receive]
+	denyCurrentBranch = refuse
